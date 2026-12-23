@@ -1,1 +1,0 @@
-# Proyek_UAS_program_translator_inggris_indonesia
